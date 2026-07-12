@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 # 💫 About Me:
-🔭 Currently working on Full Stack Development and AI projects.<br><br>🌱 Currently learning Java, Data Structures & Algorithms, Database Management Systems (DBMS), Cloud, and DevOps.<br><br>👯 Open to collaborating on Open Source and Full Stack projects.<br><br>🤝 Looking for internship opportunities and challenging software development projects.<br><br>💬 Ask me about Java, React, Node.js, MongoDB, SQL, Git, and GitHub.<br><br>🎯 Goal: Become a Software Engineer at a top product-based company.
+🔭 Currently working on Full Stack Development and AI projects.<br><br>🌱 Currently learning Java, Data Structures & Algorithms, Database Management Systems (DBMS), Cloud, and DevOps.<br><br>👯 Open to collaborating on Open Source and Full Stack projects.<br><br>🤝 Looking for internship opportunities and challenging software development projects.<br><br>💬 Ask me about Java, DSA, DBMS, React, Node.js, MongoDB, SQL, MySql, Git, and GitHub.<br><br>🎯 Goal: Become a Software Engineer at a top product-based company.
 
 
 ## 🌐 Socials:
